@@ -3,6 +3,7 @@ slug: zai-2027-kai-qi-zhi-qian-yu-ai-dui-tan-zhe-ge-shi-jie-hai
 date: '2026-12-31T10:21:11.019Z'
 source: original
 title: 在2027开启之前，与AI对谈：这个世界还有救吗？
+updated: '2026-12-31T10:21:15.682Z'
 draft: false
 ---
 
